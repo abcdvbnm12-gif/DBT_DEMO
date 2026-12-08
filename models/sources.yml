@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: demo           # Logical name used in dbt's source() function
+    database: demo          # Exact Snowflake database name
+    schema: demo_schema            # Snowflake schema name (defaults to source 'name' if omitted)
+    tables:
+      - name: bike
+      - name: weather
